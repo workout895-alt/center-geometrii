@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="26" fill="#0d131a"/>
+  <rect x="8" y="8" width="112" height="112" rx="20" fill="none" stroke="#ea580c" stroke-width="2" opacity="0.45"/>
+  <!-- Wheel & alignment angle axes -->
+  <circle cx="64" cy="64" r="34" fill="none" stroke="#f8fafc" stroke-width="4.5"/>
+  <circle cx="64" cy="64" r="14" fill="none" stroke="#ea580c" stroke-width="3.5"/>
+  <circle cx="64" cy="64" r="4" fill="#ea580c"/>
+  <!-- Precision laser crosshairs & camber angle -->
+  <path d="M64 18 V36 M64 92 V110 M18 64 H36 M92 64 H110" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M36 28 L50 98" stroke="#ea580c" stroke-width="2" stroke-dasharray="4 3" opacity="0.85"/>
+</svg>

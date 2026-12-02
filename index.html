@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Центр геометрии — Развал-схождение в Боралдае (Алматы) | ул. Аксай, 53а</title>
+  <meta name="description" content="Центр геометрии: профессиональный развал-схождение и регулировка углов установки колёс по предварительной записи. Боралдай, мкр. Жайнак, ул. Аксай, 53а. Ежедневно 08:00–20:00. Запись: +7 707 540 41 62.">
+  <meta property="og:title" content="Центр геометрии — Развал-схождение по записи">
+  <meta property="og:description" content="Точная настройка геометрии колёс для легковых авто, кроссоверов и внедорожников. Без очередей, по предварительной записи.">
+  <meta property="og:image" content="assets/work_tech.jpg">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f3f5f8;
+      --surface: #ffffff;
+      --dark: #0d131a;
+      --dark-soft: #1a232e;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --accent: #ea580c;
+      --accent-hover: #c2410c;
+      --accent-soft: #ffedd5;
+      --blue: #0284c7;
+      --border: #e2e8f0;
+      --shadow-sm: 0 8px 24px rgba(13, 19, 26, 0.05);
+      --shadow-md: 0 22px 50px rgba(13, 19, 26, 0.12);
+      --radius-lg: 24px;
+      --radius-md: 16px;
+      --font: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.56;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      height: 74px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+    .brand-logo { width: 44px; height: 44px; border-radius: 12px; flex-shrink: 0; }
+    .brand-title { font-weight: 800; font-size: 1.08rem; line-height: 1.15; color: var(--dark); }
+    .brand-sub { font-size: 0.76rem; color: var(--text-muted); font-weight: 500; }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+    .nav a:hover { color: var(--dark); }
+
+    .header-right { display: flex; align-items: center; gap: 14px; flex-shrink: 0; }
+    .header-hours { text-align: right; font-size: 0.76rem; color: var(--text-muted); line-height: 1.3; }
+    .header-hours strong { display: block; color: #15803d; font-weight: 700; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: 12px;
+      font-family: var(--font);
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.16s ease, background-color 0.16s ease;
+    }
+    .btn:active { transform: translateY(1px); }
+    .btn-accent {
+      background: var(--accent);
+      color: #fff;
+      box-shadow: 0 10px 24px rgba(234, 88, 12, 0.28);
+    }
+    .btn-accent:hover { background: var(--accent-hover); transform: translateY(-1px); }
+    .btn-dark { background: var(--dark); color: #fff; }
+    .btn-dark:hover { background: var(--dark-soft); transform: translateY(-1px); }
+    .btn-outline { background: var(--surface); color: var(--dark); border-color: var(--border); }
+    .btn-outline:hover { border-color: var(--dark); }
+
+    /* Hero */
+    .hero { padding: 48px 0 64px; }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.06fr 0.94fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: #9a3412;
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+    .hero-title {
+      font-size: clamp(2.1rem, 4.2vw, 3.3rem);
+      font-weight: 800;
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+      color: var(--dark);
+      margin-bottom: 18px;
+    }
+    .hero-title span { color: var(--accent); }
+    .hero-desc {
+      font-size: 1.02rem;
+      color: var(--text-muted);
+      max-width: 540px;
+      margin-bottom: 26px;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 26px; }
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      max-width: 530px;
+    }
+    .stat-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+
+    .hero-visual {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 12px;
+      box-shadow: var(--shadow-md);
+    }
+    .hero-img-wrap { border-radius: 16px; overflow: hidden; aspect-ratio: 4 / 3; background: #e2e8f0; }
+    .hero-img-wrap img { width: 100%; height: 100%; object-fit: cover; }
+    .hero-floating {
+      margin-top: 12px;
+      background: var(--dark);
+      color: #fff;
+      border-radius: 14px;
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .hero-floating strong { display: block; font-size: 0.94rem; }
+    .hero-floating span { font-size: 0.8rem; color: #cbd5e1; }
+
+    /* Sections */
+    .section { padding: 64px 0; }
+    .section-head { max-width: 660px; margin-bottom: 34px; }
+    .section-head.center { text-align: center; margin-left: auto; margin-right: auto; }
+    .section-tag {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    .section-title {
+      font-size: clamp(1.75rem, 3vw, 2.45rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: var(--dark);
+      margin-bottom: 10px;
+    }
+    .section-sub { color: var(--text-muted); font-size: 0.98rem; }
+
+    /* Booking & Services Selector */
+    .calc-card {
+      background: var(--dark);
+      color: #fff;
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 32px;
+      align-items: start;
+      box-shadow: var(--shadow-md);
+    }
+    .calc-label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #94a3b8;
+      margin-bottom: 10px;
+    }
+    .chip-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+    .calc-chip {
+      padding: 10px 15px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.06);
+      color: #e2e8f0;
+      font-family: var(--font);
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .calc-chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+    .check-list { display: grid; gap: 10px; }
+    .check-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 13px 16px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(255, 255, 255, 0.05);
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .check-item:hover { background: rgba(255, 255, 255, 0.09); }
+    .check-item.checked { border-color: var(--accent); background: rgba(234, 88, 12, 0.16); }
+    .check-left { display: flex; align-items: center; gap: 12px; font-size: 0.92rem; font-weight: 600; }
+    .check-left input { width: 18px; height: 18px; accent-color: var(--accent); cursor: pointer; }
+    .check-price { font-weight: 800; color: #fdba74; white-space: nowrap; font-size: 0.92rem; }
+
+    .calc-summary {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 20px;
+      padding: 26px;
+    }
+    .calc-total { font-size: clamp(1.9rem, 3.2vw, 2.5rem); font-weight: 800; color: #fb923c; line-height: 1.12; margin: 6px 0; }
+    .calc-details { font-size: 0.86rem; color: #cbd5e1; margin-bottom: 18px; }
+    .form-input {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: rgba(255, 255, 255, 0.08);
+      color: #fff;
+      font-family: var(--font);
+      font-size: 0.9rem;
+      margin-bottom: 10px;
+    }
+    .form-input::placeholder { color: #94a3b8; }
+
+    /* Symptoms */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+    .info-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px 20px;
+      box-shadow: var(--shadow-sm);
+    }
+    .card-ico {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      display: grid;
+      place-items: center;
+      font-size: 1.25rem;
+      margin-bottom: 14px;
+    }
+    .info-card h3 { font-size: 1rem; font-weight: 800; margin-bottom: 6px; color: var(--dark); }
+    .info-card p { font-size: 0.87rem; color: var(--text-muted); }
+
+    /* Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .photo-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .photo-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+    .photo-media { aspect-ratio: 4 / 3; overflow: hidden; background: #e2e8f0; }
+    .photo-media img { width: 100%; height: 100%; object-fit: cover; }
+    .photo-caption {
+      padding: 16px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .photo-caption strong { font-size: 0.94rem; }
+    .photo-tag {
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--bg);
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+    .photo-tag.real { background: #dcfce7; color: #166534; }
+
+    /* Contacts */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 24px;
+    }
+    .contact-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-sm);
+    }
+    .contact-list { display: grid; gap: 16px; margin: 20px 0 26px; }
+    .contact-row { display: flex; gap: 12px; align-items: flex-start; }
+    .contact-ico {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: var(--bg);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .contact-row span { display: block; font-size: 0.76rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; }
+    .contact-row strong { font-size: 0.96rem; }
+
+    .pay-box {
+      background: linear-gradient(135deg, #0d131a 0%, #1a232e 100%);
+      color: #fff;
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .pay-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .pay-chip {
+      padding: 8px 14px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.1);
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    /* Footer */
+    .footer {
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      padding: 26px 0 90px;
+    }
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    .mobile-cta {
+      display: none;
+      position: fixed;
+      left: 14px;
+      right: 14px;
+      bottom: 14px;
+      z-index: 45;
+      background: #25d366;
+      color: #fff;
+      padding: 14px 20px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.94rem;
+      text-align: center;
+      box-shadow: 0 12px 28px rgba(37, 211, 102, 0.35);
+    }
+
+    /* Lightbox */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(13, 19, 26, 0.78);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .lightbox-img {
+      max-width: 92vw;
+      max-height: 86vh;
+      border-radius: 18px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+
+    @media (max-width: 980px) {
+      .nav, .header-hours { display: none; }
+      .hero-grid, .calc-card, .contact-grid { grid-template-columns: 1fr; }
+      .cards-grid { grid-template-columns: repeat(2, 1fr); }
+      .gallery-grid { grid-template-columns: 1fr; max-width: 520px; margin: 0 auto; }
+    }
+    @media (max-width: 600px) {
+      .brand-title { font-size: 0.98rem; }
+      .header .btn-dark { padding: 10px 14px; font-size: 0.82rem; }
+      .hero { padding: 28px 0 44px; }
+      .section { padding: 44px 0; }
+      .hero-stats, .cards-grid { grid-template-columns: 1fr; }
+      .calc-card { padding: 22px 18px; }
+      .mobile-cta { display: block; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <img src="assets/logo.svg" alt="Логотип Центр геометрии" class="brand-logo">
+        <div>
+          <div class="brand-title">Центр геометрии</div>
+          <div class="brand-sub">Развал-схождение • Боралдай, ул. Аксай, 53а</div>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <a href="#booking">Запись и цены</a>
+        <a href="#symptoms">Когда ехать</a>
+        <a href="#stand">Стенд и фото</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-right">
+        <div class="header-hours">
+          <strong>По записи ежедневно</strong>
+          08:00 – 20:00
+        </div>
+        <a href="tel:+77075404162" class="btn btn-dark">Позвонить</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-pill">📍 Боралдай, мкр. Жайнак, ул. Аксай, 53а • Работаем по записи</div>
+          <h1 class="hero-title">
+            Точный <span>развал-схождение</span> без очередей
+          </h1>
+          <p class="hero-desc">
+            Профессиональная регулировка углов установки колёс в Центре геометрии. Ровный руль, устойчивость на трассе и защита шин от преждевременного износа. Принимаем строго по записи — вы заезжаете в бокс точно в своё время.
+          </p>
+          <div class="hero-actions">
+            <a href="#booking" class="btn btn-accent">Записаться на время</a>
+            <a href="https://wa.me/77075404162?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D1%80%D0%B0%D0%B7%D0%B2%D0%B0%D0%BB-%D1%81%D1%85%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5." target="_blank" rel="noopener" class="btn btn-outline">Написать в WhatsApp ↗</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-box"><span>🎯</span><span>Приём точно по записи</span></div>
+            <div class="stat-box"><span>🚙</span><span>Легковые, кроссоверы, джипы</span></div>
+            <div class="stat-box"><span>⭐</span><span>Рейтинг 5.0 в 2ГИС</span></div>
+            <div class="stat-box"><span>💳</span><span>Kaspi QR, перевод, наличные</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-img-wrap">
+            <img src="assets/work_tech.jpg" alt="Мастер регулирует развал-схождение на стенде">
+          </div>
+          <div class="hero-floating">
+            <div>
+              <strong>Центр геометрии</strong>
+              <span>Ежедневно 08:00 – 20:00 • Новый адрес: ул. Аксай, 53а</span>
+            </div>
+            <a href="#booking" class="btn btn-accent" style="padding:10px 16px;font-size:0.84rem;">Запись</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="booking" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Предварительная запись</span>
+          <h2 class="section-title">Рассчитайте и выберите время визита</h2>
+          <p class="section-sub">Укажите тип автомобиля, отметьте нужные работы и отправьте заявку мастеру в WhatsApp.</p>
+        </div>
+
+        <div class="calc-card">
+          <div>
+            <span class="calc-label">1. Тип автомобиля</span>
+            <div class="chip-row" id="carType">
+              <button type="button" class="calc-chip active" data-add="0" data-label="Легковой авто">Легковой</button>
+              <button type="button" class="calc-chip" data-add="1500" data-label="Кроссовер / Минивэн">Кроссовер / Минивэн</button>
+              <button type="button" class="calc-chip" data-add="3000" data-label="Внедорожник / Рамный джип">Внедорожник / Джип</button>
+            </div>
+
+            <span class="calc-label">2. Выберите услуги (можно несколько)</span>
+            <div class="check-list" id="serviceChecks">
+              <label class="check-item checked">
+                <div class="check-left">
+                  <input type="checkbox" checked data-price="6000" data-name="Развал-схождение (передняя ось)">
+                  <span>Развал-схождение (передняя ось)</span>
+                </div>
+                <span class="check-price">6 000 ₸</span>
+              </label>
+              <label class="check-item">
+                <div class="check-left">
+                  <input type="checkbox" data-price="3000" data-name="Задняя ось (полная геометрия)">
+                  <span>Задняя ось (полная геометрия)</span>
+                </div>
+                <span class="check-price">+ 3 000 ₸</span>
+              </label>
+              <label class="check-item">
+                <div class="check-left">
+                  <input type="checkbox" data-price="2000" data-name="Осмотр ходовой перед регулировкой">
+                  <span>Осмотр ходовой перед регулировкой</span>
+                </div>
+                <span class="check-price">2 000 ₸</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="calc-summary">
+            <div style="font-size:0.85rem;color:#cbd5e1;">Ориентировочная стоимость</div>
+            <div class="calc-total" id="calcTotal">6 000 ₸</div>
+            <div class="calc-details" id="calcDetails">Легковой авто • Развал-схождение (передняя ось)</div>
+            <input type="text" id="carModel" class="form-input" placeholder="Марка и модель авто (напр. Camry 70)">
+            <input type="text" id="visitTime" class="form-input" placeholder="Удобный день и время (напр. сегодня в 16:00)">
+            <button type="button" class="btn btn-accent" style="width:100%;" onclick="sendToWhatsApp()">Записаться в WhatsApp</button>
+            <p style="font-size:0.78rem;color:#94a3b8;margin-top:12px;">* Цены ориентировочные — мастер подтвердит точную стоимость и свободное окно в WhatsApp.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="symptoms" class="section">
+      <div class="container">
+        <div class="section-head center">
+          <span class="section-tag">Диагностика</span>
+          <h2 class="section-title">Когда нужно делать развал-схождение</h2>
+          <p class="section-sub">Своевременная регулировка продлевает ресурс резины и делает управление безопасным.</p>
+        </div>
+        <div class="cards-grid">
+          <div class="info-card">
+            <div class="card-ico">↪️</div>
+            <h3>Тянет машину в сторону</h3>
+            <p>Автомобиль уводит влево или вправо на ровной дороге при отпускании руля.</p>
+          </div>
+          <div class="info-card">
+            <div class="card-ico">🛞</div>
+            <h3>Подъедает резину</h3>
+            <p>Заметный неравномерный износ протектора по внутреннему или внешнему краю.</p>
+          </div>
+          <div class="info-card">
+            <div class="card-ico">🔧</div>
+            <h3>После ремонта ходовой</h3>
+            <p>Замена рулевых тяг, наконечников, рычагов, амортизаторов или сайлентблоков.</p>
+          </div>
+          <div class="info-card">
+            <div class="card-ico">❄️</div>
+            <h3>Сезонная смена шин</h3>
+            <p>После ям, удара в бордюр или при переходе на летний / зимний комплект колёс.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="stand" class="section">
+      <div class="container">
+        <div class="section-head center">
+          <span class="section-tag">Оборудование и работа</span>
+          <h2 class="section-title">Точность настройки в боксе</h2>
+          <p class="section-sub">Нажмите на фото, чтобы рассмотреть детали.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <article class="photo-card" onclick="openLightbox('assets/real_stand_2gis.jpg')">
+            <div class="photo-media">
+              <img src="assets/real_stand_2gis.jpg" alt="Реальный стенд и прибор геометрии из 2ГИС">
+            </div>
+            <div class="photo-caption">
+              <strong>Реальный стенд на месте</strong>
+              <span class="photo-tag real">Фото 2ГИС</span>
+            </div>
+          </article>
+
+          <article class="photo-card" onclick="openLightbox('assets/work_tech.jpg')">
+            <div class="photo-media">
+              <img src="assets/work_tech.jpg" alt="Регулировка рулевых тяг мастером">
+            </div>
+            <div class="photo-caption">
+              <strong>Регулировка углов и тяг</strong>
+              <span class="photo-tag">Процесс</span>
+            </div>
+          </article>
+
+          <article class="photo-card" onclick="openLightbox('assets/sensor_closeup.jpg')">
+            <div class="photo-media">
+              <img src="assets/sensor_closeup.jpg" alt="Оптический датчик на колесе">
+            </div>
+            <div class="photo-caption">
+              <strong>Контроль геометрии 3D</strong>
+              <span class="photo-tag">Точность</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacts" class="section">
+      <div class="container contact-grid">
+        <div class="contact-box">
+          <span class="section-tag">Новый адрес и запись</span>
+          <h2 class="section-title">Как нас найти</h2>
+          <div class="contact-list">
+            <div class="contact-row">
+              <div class="contact-ico">📍</div>
+              <div>
+                <span>Новый адрес</span>
+                <strong>пос. Боралдай, мкр. Жайнак, ул. Аксай, 53а (1 этаж)</strong>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="contact-ico">🚌</div>
+              <div>
+                <span>Ориентир</span>
+                <strong>Остановка «Село Токпанова» (1 мин пешком, 150 м)</strong>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="contact-ico">🕒</div>
+              <div>
+                <span>График работы</span>
+                <strong>Ежедневно с 08:00 до 20:00 (по предварительной записи)</strong>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="contact-ico">📞</div>
+              <div>
+                <span>Телефон и WhatsApp</span>
+                <strong><a href="tel:+77075404162">+7 (707) 540-41-62</a></strong>
+              </div>
+            </div>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <a href="https://wa.me/77075404162?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D1%80%D0%B0%D0%B7%D0%B2%D0%B0%D0%BB-%D1%81%D1%85%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5." target="_blank" rel="noopener" class="btn btn-accent">Написать в WhatsApp</a>
+            <a href="https://2gis.kz/almaty/firm/70000001119356966/76.829632%2C43.38308" target="_blank" rel="noopener" class="btn btn-outline">Открыть в 2ГИС ↗</a>
+          </div>
+        </div>
+
+        <div class="pay-box">
+          <div>
+            <span class="section-tag" style="color:#fb923c;">Оплата и гарантия</span>
+            <h3 style="font-size:1.7rem;font-weight:800;margin-bottom:10px;">Центр геометрии</h3>
+            <p style="color:#cbd5e1;font-size:0.94rem;">Принимаем оплату сразу после регулировки и проверки ровности руля:</p>
+            <div class="pay-chips">
+              <span class="pay-chip">Kaspi QR / QR-код</span>
+              <span class="pay-chip">Перевод с карты</span>
+              <span class="pay-chip">Наличный расчёт</span>
+            </div>
+          </div>
+          <div style="border-top:1px solid rgba(255,255,255,0.14);padding-top:16px;font-size:0.88rem;color:#cbd5e1;">
+            Рейтинг в 2ГИС: <strong style="color:#fff;">5.0 ★</strong> • Работаем по записи, без лишнего ожидания
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong>Центр геометрии</strong> • Развал-схождение</div>
+      <div>пос. Боралдай, ул. Аксай, 53а • Ежедневно 08:00 – 20:00</div>
+      <div><a href="tel:+77075404162">+7 (707) 540-41-62</a></div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/77075404162?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D1%80%D0%B0%D0%B7%D0%B2%D0%B0%D0%BB-%D1%81%D1%85%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5." target="_blank" rel="noopener" class="mobile-cta">Записаться в WhatsApp</a>
+
+  <div class="modal-backdrop" id="lightbox" onclick="this.classList.remove('open')">
+    <img src="" alt="Просмотр фото" class="lightbox-img" id="lightboxImg">
+  </div>
+
+  <script>
+    let carAdd = 0;
+    let carLabel = 'Легковой авто';
+
+    function formatPrice(n) {
+      return n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ₸';
+    }
+
+    function updateCalc() {
+      const checks = Array.from(document.querySelectorAll('#serviceChecks input:checked'));
+      let sum = checks.reduce((acc, el) => acc + Number(el.dataset.price), 0);
+      if (checks.length > 0) sum += carAdd;
+      const names = checks.map(el => el.dataset.name);
+      document.getElementById('calcTotal').textContent = sum > 0 ? formatPrice(sum) : '0 ₸';
+      document.getElementById('calcDetails').textContent = names.length
+        ? `${carLabel} • ${names.join(', ')}`
+        : `${carLabel} • Выберите хотя бы одну услугу`;
+    }
+
+    document.querySelectorAll('#carType .calc-chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#carType .calc-chip').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        carAdd = Number(btn.dataset.add);
+        carLabel = btn.dataset.label;
+        updateCalc();
+      });
+    });
+
+    document.querySelectorAll('#serviceChecks input').forEach(cb => {
+      cb.addEventListener('change', () => {
+        cb.closest('.check-item').classList.toggle('checked', cb.checked);
+        updateCalc();
+      });
+    });
+
+    function sendToWhatsApp() {
+      const checks = Array.from(document.querySelectorAll('#serviceChecks input:checked')).map(el => el.dataset.name);
+      const total = document.getElementById('calcTotal').textContent;
+      const model = document.getElementById('carModel').value.trim();
+      const time = document.getElementById('visitTime').value.trim();
+      let msg = `Здравствуйте! Хочу записаться в Центр геометрии:\n- Авто: ${model || carLabel}\n- Услуги: ${checks.length ? checks.join(', ') : 'Консультация'}\n- Ориентир: ${total}`;
+      if (time) msg += `\n- Желаемое время: ${time}`;
+      window.open(`https://wa.me/77075404162?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+    }
+
+    function openLightbox(src) {
+      document.getElementById('lightboxImg').src = src;
+      document.getElementById('lightbox').classList.add('open');
+    }
+  </script>
+</body>
+</html>
